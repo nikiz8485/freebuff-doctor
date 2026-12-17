@@ -12,6 +12,7 @@
     "LICENSE"
   ],
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "doctor": "node src/cli.mjs doctor"
   },
   "keywords": [

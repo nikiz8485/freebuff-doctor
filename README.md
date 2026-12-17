@@ -68,6 +68,14 @@ needs network access because `npx` downloads `mcp-remote`.
 - No approvals are faked: `~/.freebuff/mcp.json` is never written.
 - Broken JSON files are reported and left untouched.
 
+## Test
+
+```bash
+npm test
+```
+
+Tested on Linux with Node 22 against temporary home and project folders.
+
 ## Related projects
 
 | Repository | Topic |
