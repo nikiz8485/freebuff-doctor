@@ -76,6 +76,7 @@ needs network access because `npx` downloads `mcp-remote`.
 | **freebuff-doctor** (this one) | Check and repair Freebuff MCP configs |
 | [freebuff-skills](https://github.com/nikiz8485/freebuff-skills) | List, check and flatten Freebuff skills |
 | [freebuff-auto-mode](https://github.com/nikiz8485/freebuff-auto-mode) | Rule engine plus AI reviewer for risky actions |
+| [freebuff-clean](https://github.com/nikiz8485/freebuff-clean) | Keeps terminal queries out of the shell prompt |
 
 ## License
 
