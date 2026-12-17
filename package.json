@@ -1,0 +1,36 @@
+{
+  "name": "freebuff-doctor",
+  "version": "0.1.0",
+  "description": "Freebuff add-on: check and repair Freebuff MCP configuration problems (missing env vars, legacy SSE, relative args, home overrides, Desktop approval state, OAuth remote servers).",
+  "type": "module",
+  "bin": {
+    "freebuff-doctor": "src/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "doctor": "node src/cli.mjs doctor"
+  },
+  "keywords": [
+    "freebuff",
+    "mcp",
+    "doctor",
+    "config",
+    "mcp-remote"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikiz8485/freebuff-doctor.git"
+  },
+  "homepage": "https://github.com/nikiz8485/freebuff-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/nikiz8485/freebuff-doctor/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
